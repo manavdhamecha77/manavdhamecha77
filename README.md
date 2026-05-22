@@ -31,8 +31,11 @@ I'm an AI undergrad at SVNIT Surat who thrives at the intersection of research a
 
 ---
 
+<div align="center">
+  
 ## Experience
 
+</div>
 <p align="left">
   <b>Software Engineer Intern</b> · Fastrac
   <span align="right" style="float: right;"><code>May 2025 – July 2025</code></span>
