@@ -9,7 +9,7 @@
 ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝  ╚═══╝  
 ```
 
-### B.Tech Artificial Intelligence · SVNIT Surat
+### B.Tech in Artificial Intelligence · SVNIT Surat
 
 *Building things that scale. Researching things that matter.*
 
@@ -17,23 +17,34 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/manavdhamecha)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/manav_dhamecha_77_)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manavdhamecha1@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=manavdhamecha77&label=Profile%20Views&color=0e75b6&style=for-the-badge)
+
+</div>
 
 ---
 
+<div align="center">
+  
 ## About
 
+</div>
 I'm an AI undergrad at SVNIT Surat who thrives at the intersection of research and engineering. I've published NLP research at international venues, won national hackathons, and shipped production software.
 
 ---
 
 ## Experience
 
-**Software Engineer Intern · Fastrac** ` May 2025 – July 2025`
+<p align="left">
+  <b>Software Engineer Intern</b> · Fastrac
+  <span align="right" style="float: right;"><code>May 2025 – July 2025</code></span>
+</p>
 
-Owned end-to-end development of a WooCommerce shipping plugin from scratch. Built real-time rate calculation across Express & Instant delivery modes, automated shipment lifecycle management (creation → tracking → cancellation → bulk label printing), and cut checkout latency through strategic caching.
-
+* **Built a WooCommerce shipping plugin** from scratch supporting 2 delivery modes (Express & Instant) with real-time rate calculation at checkout.
+* **Integrated 3+ external APIs** to automate 100% of shipment creation, tracking, cancellations, and bulk label printing, eliminating manual admin steps.
+* **Improved store operations** by enabling bulk order actions, rate comparison, and API response caching, reducing checkout latency and admin overhead.
+  
 ---
+
+<div align="center">
 
 ## Selected Achievements
 
@@ -105,4 +116,3 @@ Owned end-to-end development of a WooCommerce shipping plugin from scratch. Buil
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 </div>
-
