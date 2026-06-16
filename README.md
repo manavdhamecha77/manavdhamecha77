@@ -23,33 +23,8 @@
 ---
 
 <div align="center">
-  
-## About
 
-</div>
-I'm an AI undergrad at SVNIT Surat who thrives at the intersection of research and engineering. I've published NLP research at international venues, won national hackathons, and shipped production software.
-
----
-
-<div align="center">
-  
-## Experience
-
-</div>
-<p align="left">
-  <b>Software Engineer Intern</b> · Fastrac
-  <span align="right" style="float: right;"><code>May 2025 – July 2025</code></span>
-</p>
-
-* **Built a WooCommerce shipping plugin** from scratch supporting 2 delivery modes (Express & Instant) with real-time rate calculation at checkout.
-* **Integrated 3+ external APIs** to automate 100% of shipment creation, tracking, cancellations, and bulk label printing, eliminating manual admin steps.
-* **Improved store operations** by enabling bulk order actions, rate comparison, and API response caching, reducing checkout latency and admin overhead.
-  
----
-
-<div align="center">
-
-## Selected Achievements
+## Achievements
 
 | Recognition | Event | Scale |
 |---|---|---|
