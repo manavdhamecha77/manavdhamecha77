@@ -1,4 +1,4 @@
-<div align="center">
+![My Skill Sphere](.Animation.gif)
 
 ```
 ███╗   ███╗ █████╗ ███╗   ██╗ █████╗ ██╗   ██╗
